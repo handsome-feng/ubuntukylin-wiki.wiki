@@ -53,11 +53,14 @@
   SponsorshipProcess: https://wiki.ubuntu.com/SponsorshipProcess  
   FFe:           https://wiki.ubuntu.com/FreezeExceptionProcess  
 
-* 其他工具  
+* 服务器  
+  1. discuz  
+  2. wordpress  
+
+* 实用工具  
  1. Youcompleteme  
  2. gollum  
- 3. discuz  
- 4. wordpress
+ 3. irssi  
 
 * 常用命令  
  1. 包管理  
