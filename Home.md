@@ -1,12 +1,12 @@
 * 常用网址  
-  镜像下载：        cdimage.ubuntu.com  
+  镜像下载:         https://cdimage.ubuntu.com  
   Mirros:          https://launchpad.net/ubuntu/+archivemirrors  
   Packages Search: http://packages.ubuntu.com/  
   Source:          https://launchpad.net/ubuntu/+source/youker-assistant  
   Testing tracker: http://iso.qa.ubuntu.com/qatracker  
   Autopkgtest: http://autopkgtest.ubuntu.com/  
   seeds:  https://wiki.ubuntu.com/UbuntuStudio/Seeds  
-　        https://wiki.ubuntu.com/SeedManagement  
+          https://wiki.ubuntu.com/SeedManagement  
           https://wiki.ubuntu.com/Germinate  
           https://wiki.ubuntu.com/ProposedMigration  
           http://people.canonical.com/~ubuntu-archive/seeds/  
@@ -38,14 +38,6 @@
   Debian new and byhand pakcages: https://ftp-master.debian.org/new.html  
   Irc logs:  https://irclogs.ubuntu.com  
   Release:   https://wiki.ubuntu.com/Releases  
-  
-
-* 常用工具  
-  在线贴图工具：   https://imgur.com/  
-  在线贴文字工具： https://paste.ubuntu.com/  
-  SBuild:         https://wiki.ubuntu.com/SimpleSbuild  
-  DebDiff:        https://wiki.ubuntu.com/UbuntuStudio/DebDiff  
-  
 
 * 常用流程  
   SRU:           https://wiki.ubuntu.com/StableReleaseUpdates  
@@ -53,18 +45,50 @@
   SponsorshipProcess: https://wiki.ubuntu.com/SponsorshipProcess  
   FFe:           https://wiki.ubuntu.com/FreezeExceptionProcess  
 
-* 服务器  
-  1. discuz  
-  2. wordpress  
+* 打包工具  
+  SBuild:         https://wiki.ubuntu.com/SimpleSbuild  
+  DebDiff:        https://wiki.ubuntu.com/UbuntuStudio/DebDiff  
 
+* 在线工具  
+  在线贴图工具:    https://imgur.com/  
+  在线贴文字工具:  https://paste.ubuntu.com/  
+  在线gif制作:     http://www.soogif.com/  
+  在线流程图:      https://www.processon.com/diagrams 
+  
 * 实用工具  
  1. Youcompleteme  
  2. gollum  
  3. irssi  
+ 4. goldendict
+ 5. Beyond Compare
+ 6. SS
+ 7. xdotool  
+
+* 服务器  
+ 1. discuz  
+ 2. wordpress  
+
+* 启动流程
+ 1. BIOS
+ 2. Kernel
+ 3. lightdm
+ 4. session-manager
+
+* 设备  
+ 1. 终端: /dev/tty1 ... /dev/pts/0 ...  
 
 * 常用命令  
  1. 包管理  
  2. 系统监控  
-  
-* Snap  
-* Flatpak  
+    * 网络
+      1. ifconfig  
+      2. netstat  
+      3. tcpdump  
+      4. wireshark  
+
+* 跨版本  
+ 1. Flatpak  
+ 2. Snap  
+
+* 其他  
+ 1. ANSI控制码: http://ascii-table.com/ansi-escape-sequences.php
