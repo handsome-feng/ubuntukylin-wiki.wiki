@@ -50,16 +50,20 @@
 
 * Debian新维护人员手册: 
 
-  https://www.debian.org/doc/manuals/maint-guide/index.zh-cn.html  
+  https://www.debian.org/doc/manuals/maint-guide/index.zh-cn.html
+
   https://www.debian.org/doc/manuals/maint-guide/  
 
-* Debian开发人员手册: https://www.debian.org/doc/manuals/developers-reference/  
+* Debian开发人员手册:
+
+   https://www.debian.org/doc/manuals/developers-reference/  
 
 * Debian打包指南: 
 
   https://www.debian.org/doc/manuals/packaging-tutorial/packaging-tutorial.en.pdf
 
-  https://www.debian.org/doc/manuals/packaging-tutorial/packaging-tutorial.zh_TW.pdf  
+  https://www.debian.org/doc/manuals/packaging-tutorial/packaging-tutorial.zh_TW.pdf
+
   http://packaging.ubuntu.com/html/  
 
 * Debian Policy Manual:
@@ -70,7 +74,9 @@
 
   https://lintian.debian.org/tags/
 
-* Daily build log:   http://people.canonical.com/~ubuntu-archive/cd-build-logs/
+* Daily build log:
+
+   http://people.canonical.com/~ubuntu-archive/cd-build-logs/
 
 * Ubuntu Autopkgtest Results:
 
