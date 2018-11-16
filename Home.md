@@ -1,26 +1,18 @@
 ## 常用网址  
 
-* 镜像下载: 
+* [镜像下载](https://cdimage.ubuntu.com)
 
-  https://cdimage.ubuntu.com
+* [Mirros](https://launchpad.net/ubuntu/+archivemirrors)
 
-* Mirros:
-
-   https://launchpad.net/ubuntu/+archivemirrors
-
-* Packages Search:
+* Packages Search
 
   http://packages.ubuntu.com/
 
   https://launchpad.net/ubuntu/+source/youker-assistant
 
-* Testing tracker: 
+* [Testing tracker](http://iso.qa.ubuntu.com/qatracker  )
 
-  http://iso.qa.ubuntu.com/qatracker  
-
-* Autopkgtest: 
-
-  http://autopkgtest.ubuntu.com/
+* [Autopkgtest](http://autopkgtest.ubuntu.com/)
 
 * seeds: 
 
@@ -36,17 +28,11 @@
 
   http://people.canonical.com/~ubuntu-archive/germinate-output/
 
-* Ubuntu中文WIKI: 
+* [Ubuntu中文WIKI](http://wiki.ubuntu.org.cn/)
 
-  http://wiki.ubuntu.org.cn/  
+* [Ubuntu桌面指南](https://help.ubuntu.com/lts/ubuntu-help/index.html )
 
-* Ubuntu桌面指南: 
-
-  https://help.ubuntu.com/lts/ubuntu-help/index.html  
-
-* Ubuntu认证硬件: 
-
-  https://certification.ubuntu.com/certification/desktop/  
+* [Ubuntu认证硬件](https://certification.ubuntu.com/certification/desktop/  )
 
 * Debian新维护人员手册: 
 
@@ -66,13 +52,9 @@
 
   http://packaging.ubuntu.com/html/  
 
-* Debian Policy Manual:
+* [Debian Policy Manual](https://www.debian.org/doc/debian-policy/)
 
-  https://www.debian.org/doc/debian-policy/  
-
-* lintian tags:
-
-  https://lintian.debian.org/tags/
+* [lintian tags](https://lintian.debian.org/tags/)
 
 * Daily build log:
 
@@ -128,13 +110,10 @@
 
   https://ftp-master.debian.org/new.html  
 
-* Irc logs:
+* [Irc logs](https://irclogs.ubuntu.com)
 
-  https://irclogs.ubuntu.com  
+* [Ubuntu Release](https://wiki.ubuntu.com/Releases)
 
-* Release:
-
-  https://wiki.ubuntu.com/Releases
 
 ## 常用流程  
 
@@ -144,20 +123,29 @@
 
   http://people.canonical.com/~ubuntu-archive/pending-sru.html  
 
-* SponsorshipProcess:
+* [SponsorshipProcess](https://wiki.ubuntu.com/SponsorshipProcess  )
 
-  https://wiki.ubuntu.com/SponsorshipProcess  
+* [FFe](https://wiki.ubuntu.com/FreezeExceptionProcess)
 
-* FFe:
-
-  https://wiki.ubuntu.com/FreezeExceptionProcess 
 
 ## 常用工具
 
+* 编译系统
+
+  * automake
+  * cmake
+  * qmake
+  * meson
+
 * 打包工具
 
-  * SBuild:         https://wiki.ubuntu.com/SimpleSbuild
-  * DebDiff:        https://wiki.ubuntu.com/UbuntuStudio/DebDiff  
+  * [SBuild](https://wiki.ubuntu.com/SimpleSbuild)      
+  * [pbuilder](https://www.debian.org/doc/manuals/maint-guide/build.zh-cn.html#pbuilder) 
+  * [DebDiff](https://wiki.ubuntu.com/UbuntuStudio/DebDiff  )
+
+* 调试工具
+
+  * GDB
 
 * 在线工具  
 
@@ -187,6 +175,8 @@
   9. zsync
 
      `zsync http://cdimage.ubuntu.com/ubuntukylin/daily-live/current/cosmic-desktop-amd64.iso.zsync`
+
+
 ## 服务器  
 
  1. discuz  
