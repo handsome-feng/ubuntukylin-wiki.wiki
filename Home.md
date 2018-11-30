@@ -179,8 +179,10 @@
 
 ## 服务器  
 
- 1. discuz  
- 2. wordpress  
+  1. discuz  
+  2. wordpress  
+  3. ngrok
+  4. github webhook配置
 
 ## 启动流程
 
