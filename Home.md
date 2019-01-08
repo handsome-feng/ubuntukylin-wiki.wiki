@@ -1,4 +1,4 @@
-## 常用网址  
+## 常用网址
 
 * [镜像下载](https://cdimage.ubuntu.com)
 
@@ -38,11 +38,11 @@
 
   https://www.debian.org/doc/manuals/maint-guide/index.zh-cn.html
 
-  https://www.debian.org/doc/manuals/maint-guide/  
+  https://www.debian.org/doc/manuals/maint-guide/
 
 * Debian开发人员手册:
 
-   https://www.debian.org/doc/manuals/developers-reference/  
+   https://www.debian.org/doc/manuals/developers-reference/
 
 * Debian打包指南: 
 
@@ -50,7 +50,7 @@
 
   https://www.debian.org/doc/manuals/packaging-tutorial/packaging-tutorial.zh_TW.pdf
 
-  http://packaging.ubuntu.com/html/  
+  http://packaging.ubuntu.com/html/
 
 * [Debian Policy Manual](https://www.debian.org/doc/debian-policy/)
 
@@ -68,7 +68,7 @@
 
   https://wiki.ubuntu.com/TechnicalBoard
 
-  https://wiki.ubuntu.com/TechnicalBoardAgenda  
+  https://wiki.ubuntu.com/TechnicalBoardAgenda 
 
 * excuses(proposed迁移): 
 
@@ -76,7 +76,7 @@
 
 * packagesets:
 
-  https://people.canonical.com/~ubuntu-archive/packagesets/bionic/  
+  https://people.canonical.com/~ubuntu-archive/packagesets/bionic/ 
 
 * License Information:
 
@@ -84,44 +84,43 @@
 
 * DeveloperMembershipBoard:
 
-  https://wiki.ubuntu.com/DeveloperMembershipBoard  
+  https://wiki.ubuntu.com/DeveloperMembershipBoard 
 
 * Ubuntu Developers:
 
-  https://wiki.ubuntu.com/UbuntuDevelopers/TeamDelegation  
+  https://wiki.ubuntu.com/UbuntuDevelopers/TeamDelegation 
 
 * Bugs/EmailInterface:
 
-  https://help.launchpad.net/Bugs/EmailInterface  
+  https://help.launchpad.net/Bugs/EmailInterface 
 
 * Live filesystem information:
-
-  https://launchpad.net/~ubuntu-cdimage/+livefs/ubuntu/cosmic/ubuntukylin/  
-
+  https://launchpad.net/~ubuntu-cdimage/+livefs/ubuntu/cosmic/ubuntukylin/ 
+  
 * Debian bug-tracking system:
 
-  https://debian-administration.org/article/436/Using_the_Debian_bug-tracking_system  
+  https://debian-administration.org/article/436/Using_the_Debian_bug-tracking_system
 
 * debian archive: 
 
-  https://salsa.debian.org/handsome_feng-guest  
+  https://salsa.debian.org/handsome_feng-guest
 
 * Debian new and byhand pakcages:
 
-  https://ftp-master.debian.org/new.html  
+  https://ftp-master.debian.org/new.html
 
 * [Irc logs](https://irclogs.ubuntu.com)
 
 * [Ubuntu Release](https://wiki.ubuntu.com/Releases)
 
 
-## 常用流程  
+## 常用流程
 
 * SRU: 
 
   https://wiki.ubuntu.com/StableReleaseUpdates
 
-  http://people.canonical.com/~ubuntu-archive/pending-sru.html  
+  http://people.canonical.com/~ubuntu-archive/pending-sru.html
 
 * [SponsorshipProcess](https://wiki.ubuntu.com/SponsorshipProcess  )
 
@@ -139,7 +138,7 @@
 
 * 打包工具
 
-  * [SBuild](https://wiki.ubuntu.com/SimpleSbuild)      
+  * [SBuild](https://wiki.ubuntu.com/SimpleSbuild)
   * [pbuilder](https://www.debian.org/doc/manuals/maint-guide/build.zh-cn.html#pbuilder) 
   * [DebDiff](https://wiki.ubuntu.com/UbuntuStudio/DebDiff  )
 
@@ -147,20 +146,20 @@
 
   * GDB
 
-* 在线工具  
+* 在线工具
 
   * 在线贴图工具:    https://imgur.com/ 
   * 在线贴文字工具:  https://paste.ubuntu.com/
   * 在线gif制作:     http://www.soogif.com/
   * 在线流程图:      https://www.processon.com/diagrams 
 
-* 实用工具  
+* 实用工具
 
-  1. Youcompleteme  
+  1. Youcompleteme
 
-  2. gollum  
+  2. gollum
 
-  3. irssi  
+  3. irssi
 
   4. goldendict
 
@@ -168,7 +167,7 @@
 
   6. SS
 
-  7. xdotool  
+  7. xdotool
 
   8. typora
 
@@ -177,44 +176,53 @@
      `zsync http://cdimage.ubuntu.com/ubuntukylin/daily-live/current/cosmic-desktop-amd64.iso.zsync`
 
 
-## 服务器  
-
-  1. discuz  
-  2. wordpress  
-  3. ngrok
-  4. github webhook配置
+## 服务器
+1. discuz
+2. wordpress
+3. ngrok
+4. github webhook配置
+5. jenkins
+6. travis-ci
 
 ## 启动流程
+1. BIOS
+2. EFI
+3. Kernel
+4. systemd
+5. lightdm
+6. session-manager
 
-  1. BIOS
-  2. Kernel
-  3. systemd
-  4. lightdm
-  5. session-manager
+## 设备
 
-## 设备  
-
- 1. 终端: /dev/tty1 ... /dev/pts/0 ...  
+ 1. 终端: /dev/tty1 ... /dev/pts/0 ...
 
 
 
-## 常用命令  
+## 常用命令
 
- 1. 包管理  
- 2. 系统监控  
-    * 网络
-      1. ifconfig  
-      2. netstat  
-      3. tcpdump  
-      4. wireshark  
+* 包管理
+  * dpkg
+  * apt
+  * apt-file
+  * aptitute
 
-## 跨版本  
+* 网络
+  1. ifconfig
+  2. netstat
+  3. tcpdump
+  4. wireshark
+* 磁盘管理
+  1. fdisk
+  2. fsck
+  3. badblocks
 
-  1. Flatpak  
-  2. Snap  
+## 跨版本
+
+  1. Flatpak
+  2. Snap
   3. appimage
 
-## 其他  
+## 其他
 
   1. ANSI控制码: http://ascii-table.com/ansi-escape-sequences.php
   2. iso639: http://www.loc.gov/standards/iso639-2/php/code_list.php
